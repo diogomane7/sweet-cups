@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu – Sweet Cups | São Miguel, Azores</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.png" alt="Sweet Cups Logo" />
+    </a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">About</a>
+      <a href="order.html" class="nav-cta">Order Now</a>
+    </nav>
+  </header>
+
+  <!-- MENU HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg menu-bg"></div>
+    <div class="page-hero-content">
+      <p class="hero-tag">Fresh. Crafted. Delicious.</p>
+      <h1>Our <span class="accent-orange">Menu</span></h1>
+      <p>Every drink is crafted with love. Every bite is made fresh daily.</p>
+    </div>
+  </section>
+
+  <!-- FILTER TABS -->
+  <section class="menu-section">
+    <div class="menu-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="lattes">Lattes</button>
+      <button class="filter-btn" data-filter="hot">Hot Drinks</button>
+      <button class="filter-btn" data-filter="cold">Cold Drinks</button>
+      <button class="filter-btn" data-filter="food">Bites & Treats</button>
+    </div>
+
+    <!-- LATTES -->
+    <div class="menu-category" id="lattes">
+      <h2 class="cat-title"><span class="accent-pink">✦</span> Signature Lattes</h2>
+      <div class="menu-grid">
+
+        <div class="menu-card" data-cat="lattes">
+          <div class="menu-card-img">
+            <img src="./cinnamon-roll-latte.jpg" alt="Cinnamon Roll Latte" />
+            <span class="menu-badge badge-new">Seasonal</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Cinnamon Roll Latte</h3>
+            <p>Espresso, cinnamon syrup, steamed milk, caramel drizzle & whipped cream.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.50</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="lattes">
+          <div class="menu-card-img">
+            <img src="./raspberry-cheesecake-latte.jpg" alt="Raspberry Cheesecake Latte" />
+            <span class="menu-badge badge-fan">Fan Fav</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Raspberry Cheesecake Latte</h3>
+            <p>Creamy latte infused with raspberry & vanilla, topped with whipped cream & berry drizzle.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.90</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="lattes">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80" alt="Chocolate Coconut Latte" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Chocolate Coconut Latte</h3>
+            <p>Rich dark chocolate espresso with coconut milk, topped with toasted coconut flakes.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.70</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="lattes">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80" alt="Classic Latte" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Classic Sweet Latte</h3>
+            <p>Double espresso, velvety steamed milk, light foam. Simple perfection.</p>
+            <div class="menu-card-footer">
+              <span class="price">€3.50</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="lattes">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Caramel Cloud Latte" />
+            <span class="menu-badge badge-new">New</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Caramel Cloud Latte</h3>
+            <p>Fluffy cold foam infused with salted caramel over a smooth espresso base.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.80</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="lattes">
+          <div class="menu-card-img">
+            <img src="./matcha-latte.jpg" alt="Matcha Latte" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Matcha Sweet Latte</h3>
+            <p>Ceremonial grade matcha, oat milk, vanilla syrup and a dusting of green gold.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.60</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- HOT DRINKS -->
+    <div class="menu-category" id="hot">
+      <h2 class="cat-title"><span class="accent-orange">✦</span> Hot Drinks</h2>
+      <div class="menu-grid">
+
+        <div class="menu-card" data-cat="hot">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=400&q=80" alt="Hot Chocolate" />
+            <span class="menu-badge badge-fan">Fan Fav</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Sweet Cups Hot Chocolate</h3>
+            <p>Thick, indulgent hot chocolate loaded with mini marshmallows and cream.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.20</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="hot">
+          <div class="menu-card-img">
+            <img src="./double-americano.jpeg" alt="Americano" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Double Americano</h3>
+            <p>Two rich shots of espresso with hot water. Clean, bold and satisfying.</p>
+            <div class="menu-card-footer">
+              <span class="price">€2.80</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="hot">
+          <div class="menu-card-img">
+            <img src="./cappuccino.jpg" alt="Cappuccino" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Cappuccino</h3>
+            <p>Espresso, steamed milk and thick velvety foam. Italian classic, Azorean heart.</p>
+            <div class="menu-card-footer">
+              <span class="price">€3.00</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="hot">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=400&q=80" alt="Chai Latte" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Spiced Chai Latte</h3>
+            <p>Warming blend of tea, ginger, cardamom, cinnamon and creamy steamed milk.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.00</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- COLD DRINKS -->
+    <div class="menu-category" id="cold">
+      <h2 class="cat-title"><span class="accent-pink">✦</span> Cold Drinks</h2>
+      <div class="menu-grid">
+
+        <div class="menu-card" data-cat="cold">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Iced Latte" />
+            <span class="menu-badge badge-new">Summer Pick</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Iced Caramel Latte</h3>
+            <p>Chilled espresso over ice with oat milk and a generous caramel drizzle.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.50</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="cold">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Cold Brew" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Cold Brew</h3>
+            <p>Slow-steeped 20 hours for a smooth, low-acid coffee experience. Served over ice.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.00</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="cold">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=400&q=80" alt="Frappuccino Style" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Sweet Cups Frappé</h3>
+            <p>Blended coffee, ice, milk & your choice of flavour syrup. Thick, creamy and frosty.</p>
+            <div class="menu-card-footer">
+              <span class="price">€5.20</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="cold">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?w=400&q=80" alt="Iced Matcha" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Iced Matcha Latte</h3>
+            <p>Ceremonial matcha shaken with oat milk and poured over ice. Refreshing & antioxidant rich.</p>
+            <div class="menu-card-footer">
+              <span class="price">€4.80</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- FOOD -->
+    <div class="menu-category" id="food">
+      <h2 class="cat-title"><span class="accent-orange">✦</span> Bites & Treats</h2>
+      <div class="menu-grid">
+
+        <div class="menu-card" data-cat="food">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&q=80" alt="Chocolate Chip Cookie" />
+            <span class="menu-badge badge-fan">Best Seller</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Chocolate Chip Cookie</h3>
+            <p>Thick, soft-baked cookie loaded with melty chocolate chips. Made fresh daily.</p>
+            <div class="menu-card-footer">
+              <span class="price">€2.50</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="food">
+          <div class="menu-card-img">
+            <img src="./brookie.jpg" alt="Brookie" />
+            <span class="menu-badge badge-new">House Special</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>The Brookie</h3>
+            <p>Half brownie, half cookie — all delicious. The best of both worlds, together at last.</p>
+            <div class="menu-card-footer">
+              <span class="price">€3.00</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="food">
+          <div class="menu-card-img">
+            <img src="./cinnamon-rolls.jpg" alt="Cinnamon Roll" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Cinnamon Roll</h3>
+            <p>Soft, gooey, buttery cinnamon roll baked in-house and glazed with cream cheese icing.</p>
+            <div class="menu-card-footer">
+              <span class="price">€3.50</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="food">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&q=80" alt="Glazed Donut" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Sweet Cups Glazed Donut</h3>
+            <p>Fluffy ring donut with a sweet glaze and caramel drizzle. Pairs perfectly with any latte.</p>
+            <div class="menu-card-footer">
+              <span class="price">€2.80</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="food">
+          <div class="menu-card-img">
+            <img src="./raspberry-cheesecake-cookie.jpg" alt="Raspberry Cookie" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Raspberry Cheesecake Cookie</h3>
+            <p>Buttery cookie filled with cream cheese and tangy raspberry jam. A dessert disguised as a snack.</p>
+            <div class="menu-card-footer">
+              <span class="price">€2.80</span>
+              <a href="order.html" class="btn btn-pink btn-xs">Order</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ALLERGEN NOTE -->
+    <div class="allergen-note">
+      <span>ℹ️</span>
+      <p>All items may contain traces of gluten, dairy, nuts and eggs. Please inform our team of any allergies when ordering. Prices may vary. Menu subject to seasonal changes.</p>
+    </div>
+
+  </section>
+
+  <!-- ORDER CTA -->
+  <section class="cta-strip">
+    <h2>Seen something you like?</h2>
+    <p>Order takeaway online and pick it up whenever suits you — no waiting in line.</p>
+    <a href="order.html" class="btn btn-pink btn-large">Order Now</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Sweet Cups" class="footer-logo" />
+        <p>São Miguel's go-to spot for<br>craft lattes & sweet treats.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="order.html">Order</a>
+      </div>
+      <div class="footer-links">
+        <h4>Hours</h4>
+        <p>Mon – Fri: 8:30am – 6pm</p>
+        <p>Saturday: 12pm – 6pm</p>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <p>sweetcups@gmail.com</p>
+        <p>São Miguel, Azores</p>
+        <a href="https://maps.app.goo.gl/29QGsP1LTFwudvmr6" target="_blank">Get Directions →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Sweet Cups · All Rights Reserved · São Miguel, Azores 🌺</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
